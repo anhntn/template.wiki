@@ -5,7 +5,7 @@
 * git commit -m "first commit"
 * git remote add origin git@github.com:anhntn/template.git
 * git push -u origin master
-###or push an existing repository from the command line
+### or push an existing repository from the command line
 
 * git remote add origin git@github.com:anhntn/template.git
 * git push -u origin master
